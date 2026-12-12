@@ -1,0 +1,2 @@
+# steamunlocked-horror-eaod
+SteamUnlocked Horror — Complete Category Catalog &amp; Guide (2026) — Official SteamUnlocked Catalog &amp; Technical Guide
